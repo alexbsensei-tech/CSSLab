@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .container {
+    width: 300px;
+    border: 1px solid black;
+    margin: 20px;
+    position: relative;
+    
+  }
+
+  .absolute-box {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 50px;
+    height: 50px;
+    background-color: lightgreen;
+    z-index: 0;
+  }
+  .container p {
+    margin: 0;
+    position: inherit; /* Ensure the text is positioned relative to the container */
+    z-index: 1; /* Set a higher z-index to display above the absolute box */
+  }
+</style>
+</head>
+<body>
+
+    <div class="container">
+    <div class="absolute-box"></div>
+      <p>This is some text that flows around the absolute box. Because the absolute box is taken out of the normal document flow, it doesn't affect the layout of the text. The text flows as if the absolute box doesn't exist.</p>
+    </div>
+
+    <h2>Example 4: Absolute Positioning and Text Flow</h2>
+    <p>Explanation: This shows how an absolutely positioned element doesn't affect the normal flow of text. 
+        The text flows as if the .absolute-box isn't there.</p>
+
+
+</body>
+</html>

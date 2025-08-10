@@ -1,0 +1,30 @@
+.container {
+    display: flex;
+    width: 100%; /* Or a specific width */
+    flex-wrap: wrap; /* Allows wrapping if needed */
+    background-color: green;
+}
+
+.square {
+    /*width: calc(100%/7); /* 7 equal squares */
+    width: 100px;
+    /*height: calc(100%/7); /* Equal height */
+    height: 100px;
+    box-sizing: border-box; /* Include padding in width/height */
+    padding: 10px; /* Optional padding */
+    display: flex; /* Center content vertically and horizontally */
+    justify-content: center;
+    align-items: center;
+    font-size:20px;
+    color:white;
+
+}
+
+/* original that displays everything in colors */
+.red { background-color: red; }
+.orange { background-color: orange; }
+.yellow { background-color: yellow; }
+.green { background-color: green; }
+.blue { background-color: blue; }
+.indigo { background-color: indigo; }
+.violet { background-color: violet; } 

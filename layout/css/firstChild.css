@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
+body {
+    background-color: grey;
+    font-family: "Tektur", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+}
+p:first-child {
+    color: pink;
+}
+p i:first-child {
+    color: green;
+}
+h4:first-child i {
+    color: blue;
+}
+q:lang(no) { /* quotes in Norwegian */
+    quotes: "+" "+";
+}

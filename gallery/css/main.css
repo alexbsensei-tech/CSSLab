@@ -1,0 +1,113 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif; /* Set the default font family */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+}
+/* Header styles */
+header {
+    display: flex; /* Use flexbox for layout */
+    justify-content: space-between; /* Space out items evenly */
+    align-items: center; /* Center items vertically */
+    padding: 10px 20px; /* Add padding: 10px top/bottom, 20px left/right */
+    background-color: #333; /* Set background color to dark gray */
+    color: white; /* Set text color to white */
+}
+/* Logo styles */
+.logo {
+    font-size: 1.5em; /* Increase font size */
+    font-weight: bold; /* Make text bold */
+}
+/* Icons container styles */
+.icons {
+    display: flex; /* Use flexbox for layout */
+    gap: 10px; /* Add space between icons */
+}
+/* Individual icon styles */
+.icon {
+    width: 24px; /* Set width of icons */
+    height: 24px; /* Set height of icons */
+    background-color: white; /* Set background color to white */
+    border-radius: 50%; /* Make icons circular */
+}
+/* Main content styles */
+main {
+    padding: 20px; /* Add padding around main content */
+}
+/* Container for all images */
+.image-wrapper {
+    margin: 0 auto; /* Center-align image wrapper */
+}
+/* Large image container */
+.large-image-container {
+    position: relative; /* Set the container to relative positioning */
+    display: inline-block; /* Ensure the container fits the content */
+    width: auto; /* Set width to auto */
+}
+/* Small image container */
+.small-image-container {
+    position: relative; /* Set the container to relative positioning */
+    display: inline-block; /* Ensure the container fits the content */
+    width: calc(50% - 5px);
+    max-width: 706px; /* Set width to auto */
+}
+/* Large and small images common styles */
+.large-image, .small-image {
+    width: 100%; /* Set width to 100% of container */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 1%; /* Add slight border radius */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Add a shadow effect */
+    cursor: text; /* Change cursor to pointer on hover */
+}
+/* Small images container styles */
+.small-images {
+    display: flex; /* Use flexbox for layout */
+    gap: 10px; /* Add space between small images */
+    max-width: 100%; /* Ensure it does not exceed the width of the parent container */
+}
+/* Label styles */
+.image-label {
+    position: absolute; /* Set the label to absolute positioning */
+    bottom: 20px; /* Position the label 10px from the bottom */
+    left: 20px; /* Position the label 10px from the left */
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    color: white; /* White text color */
+    padding: 5px; /* Add padding around the label */
+    border-radius: 3px; /* Add slight border radius */
+    font-size: 18px; /* Set font size */
+}
+/* Small image label styles */
+.small-image-label {
+    position: absolute; /* Set the label to absolute positioning */
+    bottom: 10px; /* Position the label 10px from the bottom */
+    left: 10px; /* Position the label 10px from the left */
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    color: white; /* White text color */
+    padding: 5px; /* Add padding around the label */
+    border-radius: 3px; /* Add slight border radius */
+    font-size: 14px; /* Set font size */
+}
+/* Universal image container styles for large or small */
+.image-container {
+    position: relative; /* Set the container to relative positioning */
+    display: inline-block; /* Ensure the container fits the content */
+}
+/* Footer styles */
+footer {
+    text-align: center; /* Center-align text */
+    padding: 20px; /* Add padding around footer */
+    background-color: #333; /* Set background color to dark gray */
+    color: white; /* Set text color to white */
+}
+/* Responsive styles for screens with a maximum width of 600px */
+@media (max-width: 600px) {
+    .small-images {
+        flex-direction: column; /* Stack small images vertically */
+    }
+    .small-image {
+        width: 100%; /* Set width to 100% of container */
+    }
+    .small-image-container {
+        width: 100%; /* Set width to 100% of container */
+    }
+}

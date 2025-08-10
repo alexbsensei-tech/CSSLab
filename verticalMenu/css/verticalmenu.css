@@ -1,0 +1,74 @@
+body,ul,li,a,header {
+    background: linear-gradient(to bottom, #a8e063, #56ab2f); /* Green gradient background */
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+  }
+body {
+    margin: 0;
+  }
+header {
+    display: flex; /* Use flexbox for layout */
+    justify-content: space-between; /* Space out items evenly */
+    align-items: center; /* Center items vertically */
+    padding: 10px 20px; /* Add padding: 10px top/bottom, 20px left/right */
+    color: white; /* Set text color to white */
+    position: sticky; /* Make the header sticky */
+    top: 0; /* Stick the header to the top of the viewport */
+    z-index: 1000; /* Ensure the header stays above other content */
+}  
+/* Logo styles */
+.logo {
+  font-size: 1.5em; /* Increase font size */
+  font-weight: bold; /* Make text bold */
+}
+/* Icons container styles */
+.icons {
+  display: flex; /* Use flexbox for layout */
+  gap: 10px; /* Add space between icons */
+}
+/* Individual icon styles */
+.icon {
+  width: 24px; /* Set width of icons */
+  height: 24px; /* Set height of icons */
+  background-color: white; /* Set background color to white */
+  border-radius: 50%; /* Make icons circular */
+}
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 25%;
+    background-color: rgba(241, 241, 241, 0.9); /* Slightly transparent background */
+    position: fixed;
+    height: 100%;
+    overflow: auto;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1); /* Add a subtle shadow for depth */
+  }
+  
+  li a {
+    display: block;
+    color: #000;
+    padding: 8px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+  }
+  
+  li a.active {
+    background-color: #04AA6D;
+    color: white;
+  }
+  
+  li a:hover:not(.active) {
+    background-color: #555;
+    color: white;
+  }
+  iframe {
+    border-radius: 15px;
+  }
+  .content {
+    margin-left:25%;
+    padding:1px 16px;
+    height:1000px;
+  }

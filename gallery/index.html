@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Cities</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Cities</div>
+        <div class="icons">
+            
+            <div class="home-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="24px" height="24px">
+                    <path d="M32 12l-20 20h6v20h12V38h4v14h12V32h6z" fill="white"/>
+                </svg>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24px" height="24px">
+                    <path d="M0 0h24v24H0V0z" fill="none"/>
+                    <path d="M12 13.5l8-6.5H4l8 6.5zM2 4v16h20V4H2zm18 14H4V6h16v12z" fill="white"/>
+                </svg>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24px" height="24px">
+                    <path d="M0 0h24v24H0V0z" fill="none"/>
+                    <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zm16.85-12.91c.2-.2.2-.51 0-.71l-1.48-1.48c-.2-.2-.51-.2-.71 0l-1.8 1.8 2.19 2.19 1.8-1.8z" fill="white"/>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1>Views of world cities</h1>
+        <div class="image-wrapper">
+            <!--Large image is in its own container-->
+            <div class="large-image-container">
+                <img src="img/chicago.webp" alt="Chicago" class="large-image">
+                <div class="image-label">Chicago Downtown</div>
+            </div>
+            <!--Smaller images are in their own container-->
+            <div class="small-images">
+                <!--Each small image+label are in their own container-->
+                <div class="small-image-container">
+                    <img src="img/vegas.webp" alt="Vegas" class="small-image">
+                    <!--Label is a separate div element-->
+                    <div class="small-image-label">Paris Las Vegas</div>
+                </div>
+                <div class="small-image-container">
+                    <img src="img/miami.webp" alt="Miami" class="small-image">
+                    <div class="small-image-label">Miami Shoreline</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sensei Alex. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+.container {
+    width: 60%;
+    /*margin: auto;*/
+    overflow: hidden;
+    background-color: olive;
+    background-color: aliceblue;
+    padding-right: 20px;
+}
+.image {
+    margin-right: auto;
+    width: 250px;
+}
+.container figcaption {
+    background-color: #565457;
+    color: #fff;
+    font-size: 20px;
+    padding: 3px;
+    text-align: center;
+}
+.container figure {
+    display: flex;
+    flex-direction: column; /* Stacks image and caption vertically */
+    align-items: left; /* Centers caption under the image */
+    float:left;
+}
+.content {
+    overflow: hidden;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   
+}

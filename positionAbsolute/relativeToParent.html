@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .container {
+    width: 300px;
+    height: 200px;
+    border: 1px solid black;
+    margin: 20px;
+    position: relative; /* Make this a positioned ancestor */
+  }
+
+  .absolute-box {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 100px;
+    height: 60px;
+    background-color: lightblue;
+  }
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="absolute-box">I'm absolute! (Relative to parent)</div>
+    </div>
+    <h2>Example 2: Absolute Positioning Relative to a Parent (Using position: relative;)</h2>
+    <p>Explanation: Now, the .container has position: relative;. This makes it a positioned ancestor. 
+        The .absolute-box is now positioned relative to the .container. The 50px top and 50px left offsets are measured 
+        from the top-left corner of the .container.</p>
+
+</body>
+</html>

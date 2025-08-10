@@ -1,0 +1,18 @@
+html {
+    background-color: #cccccc;
+}
+  
+td {
+    background-color: #999;
+    font-size: 25px;
+    font-family: ARIAL, sans-serif, verdana;
+}
+/* Style for table cells */
+table td {
+  width: 50px; /* Set a fixed width for the cells */
+  height: 70px; /* Set a fixed height for the cells */
+  text-align: center; /* Center-align the text */
+  vertical-align: middle; /* Vertically align the text */
+  border: 1px solid #000; /* Add a border to the cells for better visibility */
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Add a shadow to the cells */
+}

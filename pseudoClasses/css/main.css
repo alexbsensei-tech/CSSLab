@@ -1,0 +1,31 @@
+/* unvisited link */
+a:link {
+    color: red;
+}
+/* visited link */
+a:visited {
+    color: green;
+}
+/* mouse over link */
+a:hover {
+    color: hotpink;
+}
+/* selected link */
+a:active {
+    color: blue;
+}
+a.highlight:hover {
+    color: #ff0000;
+    font-size: 22px;
+}
+h4 {
+    display: none;
+    background-color: royalblue;
+    padding: 20px;
+}
+div:hover h4 {
+    display: block;
+}
+input:focus{
+    background-color: plum;
+}

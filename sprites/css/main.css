@@ -1,0 +1,28 @@
+#home {
+    width: 46px;
+    height: 44px;
+    background: url(../img/img_navsprites_hover.gif) 0 0;/* Set the background image and position it at (0, 0) */
+}
+
+#home:hover {
+    width: 46px;
+    height: 44px;
+    background: url(../img/img_navsprites_hover.gif) 0 -45px;/* Set the background image and position it at (0, 0) */
+}
+
+#next {
+    margin-left: 20px;
+    width: 43px;
+    height: 44px;
+    background: url(../img/img_navsprites.gif) -91px 0; /* Set the background image and position it at (-91px, 0) */
+}
+#circle {
+    width: 21px;
+    height: 20px;
+    background: url(../img/spritesheet.png) 0 0; /* Set the background image and position it at (-141px, 0) */
+}
+#cow {
+    width: 26px;
+    height: 26px;
+    background: url(../img/spritesheet.png) -216px -360px; /* Set the background image and position it at (-141px, 0) */
+}

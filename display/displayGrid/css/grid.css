@@ -1,0 +1,13 @@
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: #f0f0f0;
+  }
+  
+  .inline-grid {
+    display: inline-grid;
+    grid-template-columns: 1fr;
+    background-color: #ccc;
+    width: 200px; /* Установим ширину, чтобы элементы не выходили за пределы строки */
+  }
+  

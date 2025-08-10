@@ -1,0 +1,5 @@
+.mask1 {
+    -webkit-mask-image: url(../img/cat.png); /* Safari 3.1+ */
+    mask-image: url(../img/maskImage.png);
+   /* mask-repeat: no-repeat;    */
+}

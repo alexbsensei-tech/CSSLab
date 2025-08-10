@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#example1 {
+  border: 10px solid black;
+  padding: 35px;
+  background: url(img/tulips.gif);
+  background-repeat: no-repeat;
+}
+
+#example2 {
+  border: 10px solid black;
+  padding: 35px;
+  background: url(img/tulips.gif);
+  background-repeat: no-repeat;
+  background-origin: border-box;
+}
+
+#example3 {
+  border: 10px solid black;
+  padding: 35px;
+  background: url(img/tulips.gif);
+  background-repeat: no-repeat;
+  background-origin: content-box;
+}
+</style>
+</head>
+<body>
+
+<h1>The background-origin Property</h1>
+
+<p>No background-origin (padding-box is default):</p>
+<div id="example1">
+  <h2>Sveta appreciates tulips</h2>
+  <p>Tulips are elegant, vibrant flowers that have captivated hearts for centuries. Originating from Central Asia and later becoming synonymous with the Netherlands, these blooms symbolize love, renewal, and prosperity.</p>
+  <p>With their graceful cup-shaped petals and a dazzling range of colors—from deep purples to radiant yellows—tulips bring a touch of refined beauty to gardens and bouquets alike. Their seasonal bloom in spring is a much-anticipated spectacle, painting landscapes with bursts of color and signaling the arrival of warmer days.</p>
+</div>
+
+<p>background-origin: border-box:</p>
+<div id="example2">
+    <h2>Sveta appreciates tulips</h2>
+    <p>Tulips are elegant, vibrant flowers that have captivated hearts for centuries. Originating from Central Asia and later becoming synonymous with the Netherlands, these blooms symbolize love, renewal, and prosperity.</p>
+    <p>With their graceful cup-shaped petals and a dazzling range of colors—from deep purples to radiant yellows—tulips bring a touch of refined beauty to gardens and bouquets alike. Their seasonal bloom in spring is a much-anticipated spectacle, painting landscapes with bursts of color and signaling the arrival of warmer days.</p>
+</div>
+
+<p>background-origin: content-box:</p>
+<div id="example3">
+    <h2>Sveta appreciates tulips</h2>
+    <p>Tulips are elegant, vibrant flowers that have captivated hearts for centuries. Originating from Central Asia and later becoming synonymous with the Netherlands, these blooms symbolize love, renewal, and prosperity.</p>
+    <p>With their graceful cup-shaped petals and a dazzling range of colors—from deep purples to radiant yellows—tulips bring a touch of refined beauty to gardens and bouquets alike. Their seasonal bloom in spring is a much-anticipated spectacle, painting landscapes with bursts of color and signaling the arrival of warmer days.</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+body {
+    background-color: grey;
+}
+p {
+    color: green;
+}
+.block {
+    width: 400px;
+}
+.block p {
+    color: blue;
+}
+.box p {
+    color:blueviolet;
+    width: 200px;
+}

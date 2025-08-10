@@ -1,0 +1,148 @@
+body {
+  background-color: #8b7c7c;
+  display: flex;
+  justify-content: space-between; /* This will justify the divs inside the body */
+  flex-wrap: wrap; /* Allows the divs to wrap to the next line if necessary */
+  font-family: Verdana, sans-serif;
+}
+h1 {
+  font-family: Verdana, sans-serif;
+}
+h2 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+ul {
+  padding: 0px;
+}
+li {
+  Font-size: 15px;
+  list-style-type: none;
+}
+p {
+  margin: 12px 0px;
+}
+/* Classes */
+.header {
+  display: flex; /* Use flexbox for layout */
+  align-items: center; /* Center items vertically */
+  justify-content: center; /* Center items horizontally */
+  padding: 0px;
+  margin: 0px 0px;
+  background-color: #635b5b;
+  border-radius: 15px;
+  width: 100%;
+  height: 50px;
+}
+.main {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 0px 30px;
+  padding-bottom: 1rem;
+}
+/* Define CSS class common to all package containers */
+.containerTile {
+  width: 250px;
+  height: 410px;
+  margin: 100px 15px;
+  padding: 20px 0px;
+  border-radius: 15px;
+  text-align: center;
+  background-color: #57849e;
+  box-shadow: 0px 0px 15px 5px #999;
+}
+.containerTile:hover{
+  transition-duration: 0.5s; /* Smoothly transition the transform property over 0.5 seconds */
+  transform: scale(1.1, 1.1); /* Scale the element to 110% of its original size */
+  z-index: 1; /* Ensure the element appears above other elements by setting a higher stacking order */
+}
+.price {
+  font-size: 50px;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
+.price:before {
+  content: '$';
+}
+.translucence {
+  margin: 0;
+  font-size: 20px;
+  opacity: .2;
+}
+.text {
+  font-weight: bold;
+  margin: 35px 0;
+}
+.colorRed {
+  border-top: 4px solid #c73756;
+}
+.colorOrange {
+  border-top: 4px solid #d7913b;
+}
+.colorBlue {
+  border-top: 4px solid #2b6689;
+}
+.colorGreen {
+  border-top: 4px solid #63bb34;
+}
+.buttonRed, .buttonOrange, .buttonBlue, .buttonGreen {
+  margin: auto;
+  border-radius: 10px;
+  width: 110px;
+  height: 40px;
+  padding: 5px;
+  color: #fff;
+  font-weight: bold;
+}
+.buttonRed {
+  background-color: #c73756; 
+}
+.buttonOrange {
+  background-color: #d7913b;
+}
+.buttonBlue {
+  background-color: #2b6689;
+}
+.buttonGreen {
+  background-color: #63bb34;
+}
+@media (max-width: 1284px) {
+  .main {
+      flex-direction: column; /* Stack small images vertically */
+      align-items: center; /* Center items horizontally */
+      margin: 0px 0px;
+     
+  }
+  .containerTile {
+    width: 138%; /* Set width to 100% of the viewport width */
+    margin: 10px 20px 10px 0px; /* Add space around the container */
+    padding-right: 10px;
+  }
+  li {
+    Font-size: 20px;
+    list-style-type: none;
+  }
+  h2 {
+    margin-top: 2px;
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+  .containerTile:hover {
+    transform: none; /* Remove the scaling effect */
+    z-index: auto; /* Reset the z-index */
+  }
+  .header {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Center items vertically */
+    justify-content: center; /* Center items horizontally */
+    padding: 10px;
+    background-color: #a04545;
+    border-radius: 15px;
+    width: 100vw; 
+    height: 40px;
+  }
+}
+

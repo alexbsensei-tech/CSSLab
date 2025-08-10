@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  counter-reset: section; /* Initialize both counters with spaces */
+}
+
+h2::before {
+  counter-increment: section; /* Increment the counter for each h2 element */
+  content: "Section " counter(section) ": "; /* Display the counter value before the h2 text */
+}
+
+.paragraph {
+  counter-reset: section; /* Reset the counter for each paragraph */
+}
+
+p::before {
+  counter-increment: section; /* Increment the counter for each p element */
+  content: "Paragraph " counter(section) ": "; /* Display the counter value before the p text */
+}
+
+</style>
+</head>
+    <body>
+
+        <h1>Using CSS Counters</h1>
+
+        <h2>HTML Tutorial</h2>
+        <h2>CSS Tutorial</h2>
+        <h2>JavaScript Tutorial</h2>
+        <h2>Python Tutorial</h2>
+        <h2>SQL Tutorial</h2>
+    <div class="paragraph">
+        <p>One</p>
+        <p>Two</p>
+        <p>Three</p>
+        <p>Four</p>
+    </div>
+    </body>
+</html>

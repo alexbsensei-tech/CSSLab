@@ -1,0 +1,35 @@
+img {
+    border-radius: 3%;
+    border: 2px solid white; /* Or any color you like */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Add a subtle shadow */
+}
+h1 {
+    font-family: 'Playfair Display', serif; /* Elegant serif font (or any font you like) */
+    font-size: 3em; /* Adjust size as needed */
+    font-weight: 600; /* Slightly bolder */
+    color: #333; /* Dark gray text color */
+    text-align: center; /* Center the heading */
+    margin-top: 20px; /* Add some top margin */
+    margin-bottom: 20px; /* Add some bottom margin */
+    line-height: 1.2; /* Improve line height for readability */
+    letter-spacing: 0.02em; /* Subtle letter spacing */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1); /* Subtle text shadow */
+    /* Optional: Add a background gradient */
+    /* background-image: linear-gradient(to right, #f0f0f0, #ffffff); */
+}
+.container {
+    display: flex;
+    width: 100%; /* Or a specific width */
+    flex-wrap: wrap; /* Allows wrapping if needed */
+    justify-content: center;
+}
+.container figure {
+    display: flex;
+    flex-direction: column; /* Stacks image and caption vertically */
+    align-items: center; /* Centers caption under the image */
+}
+.container figcaption {
+    padding-top: 10px; /* Adjust the value to add more padding */
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+}

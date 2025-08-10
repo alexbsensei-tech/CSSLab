@@ -1,0 +1,18 @@
+/* Container styles */
+.containerVertical {
+    display: flex; /* Use flexbox for layout */
+    flex-flow: column; /* Arrange flex items in a column */
+    height: 100px; /* Set the height of the container */
+    border: 1px solid #000; /* Add a border around the container */
+    background-color: #000;
+    width: 100px;
+}
+  
+/* Item styles */
+.item {
+    width: 100px; /* Set the width of the item */
+    height: 50px; /* Set the height of the item */
+    background-color: #ccc; /* Set the background color of the item */
+    margin-bottom: 10px; /* Add margin below each item */
+}
+  

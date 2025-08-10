@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shape Morphing Animation</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+            overflow: hidden;
+        }
+
+        .shape {
+            width: 50px;
+            height: 50px;
+            background-color: royalblue;
+            position: absolute;
+            left: 0;
+            top: 50%;
+            border-radius: 0; /* Starts as a square */
+            animation: moveShape 5s linear infinite alternate, morphShape 5s ease-in-out infinite alternate;
+        }
+
+        @keyframes moveShape {
+            0% {
+                left: 0;
+            }
+            100% {
+                left: 90%;
+            }
+        }
+
+        @keyframes morphShape {
+            0% {
+                border-radius: 0; /* Square */
+            }
+            100% {
+                border-radius: 50%; /* Circle */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="shape"></div>
+</body>
+</html>

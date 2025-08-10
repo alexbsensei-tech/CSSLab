@@ -1,0 +1,34 @@
+{
+    "header": {
+        "title": "S&S site",
+        "color": "#333",
+        "background": "#f4f4f4"
+    },
+    "menu": [
+        {
+            "text": "Home",
+            "link": "index.html"
+        },
+        {
+            "text": "Page 1",
+            "link": "page1.html",
+            "submenu": [
+                {"text": "Subpage 1A", "link": "subpage1a.html"},
+                {"text": "Subpage 1B", "link": "subpage1b.html"}
+            ]
+        },
+        {
+            "text": "Page 2",
+            "link": "page2.html",
+            "submenu": [
+                {"text": "Subpage 2A", "link": "subpage2a.html"},
+                {"text": "Subpage 2B", "link": "subpage2b.html"}
+            ]
+        }
+    ],
+    "footer": {
+        "text": "© 2025 Your Website - All Rights Reserved",
+        "background": "#333",
+        "color": "#f4f4f4"
+    }
+}

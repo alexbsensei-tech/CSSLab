@@ -1,0 +1,36 @@
+figure {
+    /*border: thin #800a0a solid;*/
+    display: flex;
+    flex-flow: column;
+    padding: 5px;
+    max-width: 220px;
+    max-height: 200px;
+    margin: auto;
+}
+  
+img {
+    max-width: 220px;
+    max-height: 150px;
+    border-radius: 3%;
+    float: left;
+    /*margin: 10px;*/
+}
+  
+figcaption {
+    background-color: #565457;
+    color: #fff;
+    font: italic smaller sans-serif;
+    font-size: 20px;
+    padding: 3px;
+    text-align: center;
+}
+.component {
+    background-color: rgb(5, 161, 161);
+    max-width: 420px;
+    padding: 10px;
+    margin-top: 10px;  
+}
+.canvas {
+    /*display: flex;*/
+
+}

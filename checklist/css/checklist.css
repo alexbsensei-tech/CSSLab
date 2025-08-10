@@ -1,0 +1,62 @@
+/* Global styles */
+body {
+    background-color: #f5f5f5; /* Set the background color */
+    font-family: sans-serif; /* Set the default font family */
+}
+
+/* Fieldset styles */
+fieldset {
+    padding-left: 40px; /* Add padding to the left */
+    padding-right: 40px; /* Add padding to the right */
+    background-color: #f5f5f5; /* Set the background color */
+    max-width: 20rem; /* Set the maximum width */
+}
+
+/* Container styles */
+.container_1 {
+    background-color: #f5f5f5; /* Set the background color */
+}
+
+/* Legend styles */
+legend {
+    font-size: 40px; /* Set the font size */
+    font-weight: bold; /* Make the text bold */
+    color: #000; /* Set the text color */
+    background-color: #f5f5f5; /* Set the background color */
+}
+
+/* Label styles */
+label {
+    padding: 15px; /* Add padding */
+    display: inline-block; /* Display as an inline-block */
+    vertical-align: center; /* Vertically align the label */
+}
+
+/* Styles for odd dt elements */
+dt:nth-child(1n+1) {
+    background-color: rgba(173, 216, 230); /* Set the background color */
+}
+
+/* Styles for even dt elements */
+dt:nth-child(2n+1) {
+    background-color: rgba(165, 204, 218); /* Set the background color */
+}
+
+/* Checkbox styles */
+input[type=checkbox] {
+    width: 40px; /* Set the width */
+    background-color: #f5f5f5; /* Set the background color */
+}
+
+/* Styles for checked checkboxes */
+input[type=checkbox]:checked + span {
+    /*text-decoration: line-through; /* Add line-through when checkbox is checked */
+    visibility: hidden; /* Hide the text when checkbox is checked */
+}
+
+/* Span styles */
+span {
+    font-size: 18px; /* Set the font size */
+    padding-left: 10px; /* Add padding to the left */
+    color: black; /* Set the text color */
+}

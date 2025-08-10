@@ -1,0 +1,7 @@
+
+.my-caption {
+    display: table-caption;
+    caption-side: top; /* you can use 'bottom' to position it below the table */
+    text-align: center;
+    font-weight: bold;
+}

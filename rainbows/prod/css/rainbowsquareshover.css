@@ -1,0 +1,44 @@
+.container {
+    display: flex;
+    width: 100%; /* Or a specific width */
+    flex-wrap: wrap; /* Allows wrapping if needed */
+}
+
+.container {
+    display: flex;
+    width: 100%; /* Or a specific width */
+    flex-wrap: wrap; /* Allows wrapping if needed */
+}
+
+.square {
+    /*width: calc(100%/7); /* 7 equal squares */
+    width: 100px;
+    /*height: calc(100%/7); /* Equal height */
+    height: 100px;
+    box-sizing: border-box; /* Include padding in width/height */
+    padding: 10px; /* Optional padding */
+    display: flex; /* Center content vertically and horizontally */
+    justify-content: center;
+    align-items: center;
+    font-size:20px;
+    color:white;
+    background-color: lightgray; /* Initial grey color */
+    transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+
+
+/* Improved method using nth-child and CSS variables */
+.square {
+    --color: lightgray; /* Default color */
+    background-color: var(--color);
+    transition: background-color 0.3s ease;
+}
+
+.square:nth-child(1):hover { --color: red; }
+.square:nth-child(2):hover { --color: orange; }
+.square:nth-child(3):hover { --color: yellow; }
+.square:nth-child(4):hover { --color: green; }
+.square:nth-child(5):hover { --color: blue; }
+.square:nth-child(6):hover { --color: indigo; }
+.square:nth-child(7):hover { --color: violet; }
